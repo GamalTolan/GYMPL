@@ -23,7 +23,7 @@ namespace GYMBLL.Services.Classes
                 throw new ArgumentException($"Trainer with ID {createSessionViewModel.TrainerId} does not exist.");
             if(!IsSessionTimeValid(createSessionViewModel.StartDate, createSessionViewModel.EndDate))
                 throw new ArgumentException("Invalid session time.");
-
+           
             var session = mapper.Map<CreateSessionViewModel, Session>(createSessionViewModel);
             unitOfWork.GetRepository<Session>().Add(session);
             return unitOfWork.SaveChanges() > 0;
