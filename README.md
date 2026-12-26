@@ -16,7 +16,6 @@ A server-rendered gym management web application built with **ASP.NET Core MVC (
 - [Installation & Setup](#installation--setup)
 - [Configuration](#configuration)
 - [Running the Project](#running-the-project)
-- [License](#license)
 
 ## Key Features
 
@@ -276,7 +275,3 @@ dotnet run --launch-profile https
 ```
 
 Execute from the `GYMPL` directory so relative seed paths resolve properly, then open `https://localhost:7026`. Categories and plans load from `wwwroot/Files`, and roles/accounts are seeded on first run.
-
-## License
-
-No license file is currently included in this repository.
